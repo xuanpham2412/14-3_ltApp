@@ -1,7 +1,7 @@
 # ôn tập
 ## Thông tin sinh viên
-- Họ và tên: Nguyễn Hoàng Việt
-- Mã sinh viên: 23810310438
+- Họ và tên: Pham Van Xuan
+- Mã sinh viên: 23810310455
 
 ## Mô tả
 bla bla
